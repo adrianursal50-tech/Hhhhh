@@ -1,0 +1,4 @@
+python-telegram-bot==13.7
+requests==2.31.0        # if you use requests.get()
+pillow==10.3.0          # if you send/edit images
+sqlite3                 # built-in, no need
